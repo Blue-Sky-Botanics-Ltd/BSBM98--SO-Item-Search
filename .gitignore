@@ -1,0 +1,7 @@
+﻿*.app
+*.alpackages/
+*.symbols/
+.vscode/
+.vs/
+*.json.user
+*.launch.json

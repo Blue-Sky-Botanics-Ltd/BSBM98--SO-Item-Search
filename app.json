@@ -1,0 +1,39 @@
+{
+  "id": "10d0d0a7-3fab-4426-ad97-6635283fc36c",
+  "name": "BSBM98--SO-Item-Search",
+  "publisher": "JamesI",
+  "version": "1.0.0.0",
+  "brief": "Sales Order Item Search",
+  "description": "Sales Order Search to include extra items on the item dropdown.",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "62f3d078-cf14-4509-ac61-2fb2e20048a8",
+      "name": "Attributes",
+      "publisher": "Technology Management",
+      "version": "20.2.202242.43709"
+    }
+  ],
+  "screenshots": [],
+  "platform": "20.0.0.0",
+  "application": "20.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "9.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
